@@ -1,0 +1,22 @@
+LITTLE LEMON RESTAURANT WEBSITE – PROJECT REPORT
+
+1. Pages / Menus
+The website contains four main pages:
+• Home – restaurant banner, weekend offer, new menu, table booking information and opening hours.
+• Menu – twelve food items with images, descriptions and prices.
+• Administration – six team members with photos and designations.
+• Contact Us – restaurant address, phone number, email and opening hours.
+
+2. Colour Scheme
+Selected colour scheme: Forest Green, Cream and Golden Yellow.
+• Forest Green is used for branding and navigation to give a fresh, natural feel.
+• Cream is used for the page background/cards to keep the layout warm and readable.
+• Golden Yellow is used for buttons and highlights to complement the Little Lemon theme.
+
+3. Technologies Used
+HTML5 and CSS3 only. No external CSS frameworks or JavaScript libraries are used.
+
+4. Footer
+The footer displays: “Designed by Nimiksha M”.
+
+Note: The restaurant contact information and team names are sample project details. Replace them if your instructor requires actual details.
